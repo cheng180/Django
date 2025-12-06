@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>主页</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            background: #f7f7f7;
+        }
+        .navbar {
+            background: #4b79a1;
+            color: white;
+            padding: 15px 30px;
+            font-size: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .content {
+            margin-top: 50px;
+            text-align: center;
+        }
+        .content h2 {
+            color: #333;
+        }
+        .logout-btn {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            background: #d9534f;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+        .logout-btn:hover {
+            background: #c9302c;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div>欢迎，{{ request.user.username }}</div>
+    <a href="/logout/" class="logout-btn">退出登录</a>
+</div>
+
+<div class="content">
+    <h2>🎉 登录成功！这是您的主界面</h2>
+    <p>你可以在这里继续扩展其他功能。</p>
+</div>
+
+</body>
+</html>
